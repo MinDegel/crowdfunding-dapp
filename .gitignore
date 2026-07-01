@@ -1,0 +1,5 @@
+node_modules/
+cache/
+artifacts/
+frontend/dist/
+.env
